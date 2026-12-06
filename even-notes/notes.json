@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pmid-39739529",
+    "title": "ZCCHC4 与 28S rRNA m6A",
+    "subtitle": "Cell Reports 2025 · PMID 39739529",
+    "body": "28S rRNA m6A 促进致癌 mRNA 翻译与酪氨酸分解。\n\n一句话结论：\nZCCHC4 高表达 → 28S rRNA A4220 位点 m6A 升高 → HPD 翻译上升 → 酪氨酸分解加快 → HGA 增多 → BAX 羰基化 → 抑制凋亡 → 肝内胆管癌进展。\n\n机制链：\n1. ZCCHC4 在肝内胆管癌中上调，预后差。\n2. 28S rRNA A4220 位点 m6A 升高。\n3. ZCCHC4 结合 m6A，拉近 eIF3G 和 mRNA 3'UTR。\n4. mRNA 成环，翻译效率上升。\n5. 关键靶点是 HPD，蛋白上升，mRNA 不变。\n6. HPD 催化 4-HPP → HGA。\n7. HGA 使 BAX 羰基化，破坏 BAX-BCL2 结合。\n8. 凋亡下降，增殖、迁移、侵袭上升。\n\n图要点：\n图 1：ZCCHC4 与 A4220 m6A 在癌中上调，预后差。\n图 2：敲除 ZCCHC4，体内外都抑制肿瘤。\n图 3：依赖催化活性，失活突变体无效。\n图 4：成环机制，不影响 40S / 60S / 80S。\n图 5：HPD 是功能靶点，属于翻译调控。\n图 6：HGA → BAX 羰基化 → 抑制凋亡。\n图 7：体内敲低 Hpd 抑制肿瘤。\n\n局限：\nBAX 的羰基化位点尚未鉴定。\n哪些 mRNA 受调控，仍不清楚。\n\n数据：\nGEO GSE244431\nPXD053421\nMTBLS10895\n\n全文：\ncell.com/cell-reports/fulltext/S2211-1247(24)01490-6"
+  },
+  {
+    "id": "how-to-use",
+    "title": "使用说明",
+    "subtitle": "先读这一条 · 操作方法",
+    "body": "这是 Muse 笔记，专门给 Even G2 眼镜做的速读应用。\n\n列表里：\n点按，打开选中的笔记。\n上滑，选上一条。\n下滑，选下一条。\n双击，退出应用。\n\n笔记里：\n点按，下一页。\n上滑，上一页。\n下滑，下一页。\n双击，返回列表。\n最后一页点按，也会返回列表。\n\n更新笔记的方法：\n改 src/notes.ts，重新打包或重新扫码。\n远程拉取见 README 的说明。\n\n这条是占位笔记。\n以后 Muse 会把新的文献解读、提纲放在这里。"
+  }
+]
